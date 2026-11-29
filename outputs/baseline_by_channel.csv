@@ -1,0 +1,8 @@
+campaign_id,channel,impressions,clicks,landing_page_sessions,registration_starts,marketing_spend_inr,leads,registrations,confirmed_final,attendees,lead_to_reg,show_up_rate,cost_per_reg,cost_per_attendee
+C01,Campus Ambassadors,136929,4862,3685,968,42000,600,520,480,390,0.867,0.75,81.0,108.0
+C02,Paid Social,325693,6867,5282,1145,93000,960,680,580,340,0.708,0.5,137.0,274.0
+C03,Creator Partners,209666,5274,4066,720,59000,490,350,290,175,0.714,0.5,169.0,337.0
+C04,College Partnerships,150205,6736,5246,841,31000,500,450,420,385,0.9,0.856,69.0,81.0
+C05,Student Referrals,72438,3453,2575,679,19000,410,350,320,275,0.854,0.786,54.0,69.0
+C06,Organic Search,68402,2404,1893,714,14000,290,250,225,195,0.862,0.78,56.0,72.0
+C07,Community Groups,65682,2474,1898,481,16000,250,200,185,165,0.8,0.825,80.0,97.0

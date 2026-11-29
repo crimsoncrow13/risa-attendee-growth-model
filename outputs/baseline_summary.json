@@ -1,0 +1,36 @@
+{
+  "duplicates_removed": {
+    "campaign_daily": 2,
+    "people": 0,
+    "lead_interactions": 0,
+    "registrations": 0,
+    "registration_history": 4,
+    "checkins": 20
+  },
+  "identified_external_people": 3625,
+  "registered_external_people": 2800,
+  "confirmed_at_end": 2500,
+  "confirmed_no_shows": 575,
+  "verified_attendees_total": 2050,
+  "verified_attendees_registered": 1925,
+  "verified_walk_ins": 125,
+  "spend_inr": 274000,
+  "cost_per_verified_attendee": 134,
+  "registration_to_attendance": 0.688,
+  "nurture_emails_sent": 1400,
+  "opt_outs": 229,
+  "targets": {
+    "launch_plan_2025-01-15": {
+      "identified_people": 3200,
+      "registrations": 2800,
+      "verified_visitors": 1800,
+      "budget_inr": 240000
+    },
+    "revised_plan_2025-03-15": {
+      "identified_people": 3600,
+      "registrations": 3200,
+      "verified_visitors": 2200,
+      "budget_inr": 300000
+    }
+  }
+}
