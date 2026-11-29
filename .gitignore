@@ -1,0 +1,6 @@
+data/app.db
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+data/raw/*.pdf
+data/raw/dataset.txt
